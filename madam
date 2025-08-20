@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Manual HTML Template</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            background-color: #f8f8f8;
+        }
+        h1 {
+            color: #333;
+        }
+        p {
+            color: #555;
+        }
+        .container {
+            background: #fff;
+            padding: 20px 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            max-width: 600px;
+            margin: auto;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Welcome to Your Manual HTML Page!</h1>
+        <p>This is a basic example of a manual HTML page. You can add your content here.</p>
+        <ul>
+            <li>Edit the text to suit your needs</li>
+            <li>Add images, links, or more sections</li>
+            <li>Customize the styles in the &lt;style&gt; block</li>
+        </ul>
+        <a href="https://github.com/KA-VAS/kalyan-vasanth" target="_blank">Visit Repository</a>
+    </div>
+</body>
+</html>
